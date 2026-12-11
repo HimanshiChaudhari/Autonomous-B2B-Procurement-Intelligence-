@@ -217,6 +217,6 @@ LLMs are strictly used for semantic reasoning.
 
 <div align="center">
 <h3>🏆 Built for EY Techathon 6.0</h3>
-<p><b>Developed by Ansh Pratap Singh</b></p>
+<p><b>Developed by Himanshi Chaudhari</b></p>
 <p>© 2026 TenderFlow Industrial Systems</p>
 </div>
